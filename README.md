@@ -35,7 +35,7 @@ A: Tap the speaker icon on the wheel screen to toggle sound on/off.
 ## Privacy Notice
 QuickDecide does NOT collect any personal information. All data is stored locally on your device using iOS UserDefaults. No analytics, no tracking, no third-party services.
 
-Advanced Mode (optional) may display non-personalized ads via Google AdMob to support free development. You can use QuickDecide Free Mode without ads at any time.
+You can use QuickDecide Free Mode without ads at any time.
 
 ## Report a Bug
 Found an issue? Email us at meonglabs.support@gmail.com or open an issue in this repository.
